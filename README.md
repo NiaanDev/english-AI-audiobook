@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AI_Audiobook
 
 Proyek Python untuk mengubah naskah meeting software developer berbahasa Inggris menjadi file audiobook multi-speaker berformat WAV menggunakan **Google Gemini TTS API** (`gemini-3.8-flash-tts`) dan SDK `google-genai`.
